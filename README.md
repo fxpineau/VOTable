@@ -8,6 +8,9 @@ The VOTable format is an XML standard for the interchange of data represented as
 The last stable version is
 **[REC-1.5](https://www.ivoa.net/documents/VOTable/20250116/)**.
 
+[RFC page](rfc/rfc-1.6.md) for [PR-1.6](https://www.ivoa.net/Documents/VOTable/20261112/)
+
+
 ## License
 
 <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">

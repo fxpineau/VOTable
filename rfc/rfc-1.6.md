@@ -30,12 +30,19 @@ The STILTS [votlint](http://www.starlink.ac.uk/stilts/sun256/votlint.html) comma
 
 ## Comments from the IVOA Community during RFC/TCG review period: **RFC_start_date** - **RFC_end_date**
 
-The comments from the TCG members during the RFC/TCG review should be included in the next section.
-In order to add a comment to the document, please edit this page and add your comment to the list below in the format used for the example (include your Wiki Name so that authors can contact you for further information). When the author(s) of the document have considered the comment, they will provide a response after the comment.
-Additional discussion about any of the comments or responses can be conducted on the WG mailing list. However, please be sure to enter your initial comments here for full consideration in any future revisions of this document
+The comments from the TCG members during the RFC/TCG review should be included as github issues in [this offical IVOA VOTable github repo](https://github.com/ivoa-std/VOTable/issues).
 
-- Sample comment by TWiki.WikiName
-  - Response (by TWiki.WikiName)
+Each issue related to this RFC have to be tagged with `rfc-1.6`.
+Groups tags ?: 
+- `TCG`
+- `App`
+- `DAL`
+- ...
+
+Once answered, the following tag may be used:
+- `rfc-1.6-accepted`
+- `rfc-1.6-resolved`
+- `rfc-1.6-rejected`
 
 ---
 
@@ -45,6 +52,8 @@ WG chairs or vice chairs must read the Document, provide comments if any (includ
 IG chairs or vice chairs are also encouraged to do the same, although their inputs are not compulsory.
 
 ### TCG Chair & Vice Chair
+
+- Put link to the TCG issue
 
 ### Applications Working Group
 
@@ -82,7 +91,7 @@ IG chairs or vice chairs are also encouraged to do the same, although their inpu
 
 If you have minor comments (typos) on the last version of the document please indicate it in the Comments column of the table and post them in the TCG comments section above with the date.
 
-| Group | Yes | No | Abstain | Comments |
+| Group | Yes | No | Abstain | gh-issue |
 | --- | --- | --- | --- | --- |
 | TCG |  |  |  |  |
 | Apps |  |  |  |  |
